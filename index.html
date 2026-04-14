@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esto es Lucha</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Krub:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-black min-h-screen bg-gradient-to-t from-black to-red-600 text-red-600 font-[Krub]">
+
+    <header class="bg-black text-center py-6">
+        <h1 class="text-4xl text-white font-bold">
+            Esto es Lucha
+            <span class="block text-xl text-yellow-500 mt-1">Todo sobre el espectáculo</span>
+        </h1>
+    </header>
+
+    <div class="bg-gray-900">
+        <nav class=" flex-col md:flex-row md:justify-between items-start gap-3 p-4 max-w-5xl mx-auto">
+            
+            <div class="flex flex-col md:flex-row gap-3">
+                <a href="#" class="text-white text-lg font-bold hover:bg-yellow-500 hover:text-black px-3 py-2 rounded transition">Inicio</a>
+                <a href="#" class="text-white text-lg font-bold hover:bg-yellow-500 hover:text-black px-3 py-2 rounded transition">Noticias</a>
+                <a href="#" class="text-white text-lg font-bold hover:bg-yellow-500 hover:text-black px-3 py-2 rounded transition">Productos</a>
+                <a href="#" class="text-white text-lg font-bold hover:bg-yellow-500 hover:text-black px-3 py-2 rounded transition">Historia</a>
+                <a href="#" class="text-white text-lg font-bold hover:bg-yellow-500 hover:text-black px-3 py-2 rounded transition">Contacto</a>
+                <a href="https://www.instagram.com/pit_zahott__/" class="text-white text-lg font-bold hover:bg-yellow-500 hover:text-black px-3 py-2 rounded transition">Instagram</a>
+            </div>
+
+        </nav>
+    </div>
+
+   
+    <section class="relative text-center py-16 bg-cover bg-center" style="background-image: url('espec.avif');">
+        
+       
+        <div class="absolute inset-0 bg-black/70"></div>
+
+        <div class="relative z-10">
+            <h2 class="text-3xl text-white font-bold mb-3">
+                ¿Qué somos?
+                <span class="block text-yellow-500 text-lg mt-1">
+                    Un sitio de y para aficionados a la lucha libre
+                </span>
+            </h2>
+
+            <p class="text-gray-300 mb-4">Esto es lucha</p>
+
+            <button class="bg-red-600 text-white px-6 py-2 rounded hover:bg-yellow-500 hover:text-black font-bold transition">
+                Saber más
+            </button>
+        </div>
+    </section>
+
+
+    <main class="max-w-5xl mx-auto py-10 grid md:grid-cols-3 gap-7">
+
+        
+        <section>
+            <a href="#" class="bg-gray-900 text-white p-6 rounded-lg shadow-md text-center flex flex-col items-center hover:bg-yellow-500 hover:text-black px-3 py-2 rounded transition">
+            <h3 class="text-xl font-bold mb-3 text-red-600">Noticias</h3>
+
+         
+            <div class="w-32 h-32 bg-red-600 rounded-full flex items-center justify-center mb-4">
+                <!--
+category: Document
+tags: [newspaper, article]
+version: "1.0"
+unicode: "eafd"
+-->
+                    <svg 
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="48"
+                    height="48"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#ffcc00"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    >
+                    <path d="M16 6h3a1 1 0 0 1 1 1v11a2 2 0 0 1 -4 0v-13a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1v12a3 3 0 0 0 3 3h11" />
+                    <path d="M8 8l4 0" />
+                    <path d="M8 12l4 0" />
+                    <path d="M8 16l4 0" />
+                    </svg>
+
+            </div>
+
+            <p>Contenido actualizado del mundo de la lucha libre.</p>
+            </a>
+        </section>
+
+        <section>
+            <a href="#" class="bg-gray-900 text-white p-6  rounded-lg shadow-md text-center flex flex-col items-center hover:bg-yellow-500 hover:text-black px-3 py-2 rounded transition">
+            <h3 class="text-xl font-bold mb-3 text-red-600">Historia</h3>
+
+            <div class="w-32 h-32 bg-red-600 rounded-full flex items-center justify-center mb-4">
+                <!--
+tags: [find, magnifier, magnifying glass]
+version: "1.0"
+unicode: "eb1c"
+-->
+                    <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="48"
+                    height="48"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#ffcc00"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    >
+                    <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                    <path d="M21 21l-6 -6" />
+                    </svg>
+            </div>
+
+            <p>Revive los momentos más importantes del ring.</p>
+            </a>
+        </section>
+            
+        <section>
+            <a href="#" class="bg-gray-900 text-white p-6  rounded-lg shadow-md text-center flex flex-col items-center hover:bg-yellow-500 hover:text-black px-3 py-2 rounded transition">
+            <h3 class="text-xl font-bold mb-3 text-red-600">Luchadores</h3>
+
+            <div class="w-32 h-32 bg-red-600 rounded-full flex items-center justify-center mb-3">
+                <svg 
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="48"
+                    height="48"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#ffcc00"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    >
+                    <path d="M11 17a2.5 2.5 0 0 0 2 0" />
+                    <path d="M12 3c-4.664 0 -7.396 2.331 -7.862 5.595a11.816 11.816 0 0 0 2 8.592a10.777 10.777 0 0 0 3.199 3.064c1.666 1 3.664 1 5.33 0a10.777 10.777 0 0 0 3.199 -3.064a11.89 11.89 0 0 0 2 -8.592c-.466 -3.265 -3.198 -5.595 -7.862 -5.595z" />
+                    <path d="M8 11l2 2" />
+                    <path d="M16 11l-2 2" />
+                </svg>
+            </div>
+                
+            <p>Conoce a las estrellas del deporte espectáculo.</p>
+            </a>
+        </section>
+
+    </main>
+
+    
+    <section class="max-w-3xl mx-auto py-10 text-white">
+        <h2 class="text-2xl font-bold mb-4 text-center">Contacto</h2>
+
+        <form class="bg-gray-900 p-6 rounded-lg shadow-md space-y-4">
+
+            <div>
+                <label class="block mb-1">Nombre</label>
+                <input type="text" class="w-full p-2 rounded text-black">
+            </div>
+
+            <div>
+                <label class="block mb-1">Teléfono</label>
+                <input type="number" class="w-full p-2 rounded text-black">
+            </div>
+
+            <div>
+                <label class="block mb-1">Correo</label>
+                <input type="email" class="w-full p-2 rounded text-black">
+            </div>
+
+            <div>
+                <p class="font-bold">¿Cómo supo de nosotros?</p>
+                <div class="grid grid-cols-2 gap-2 mt-2">
+                    <label><input type="checkbox"> Escuela</label>
+                    <label><input type="checkbox"> Redes</label>
+                    <label><input type="checkbox"> Amigos</label>
+                    <label><input type="checkbox"> Otros</label>
+                </div>
+            </div>
+
+            <div>
+                <p class="font-bold">¿Fue satisfactoria su navegación?</p>
+                <div class="flex gap-4 mt-2">
+                    <label><input type="radio" name="opcion"> Sí</label>
+                    <label><input type="radio" name="opcion"> No</label>
+                    <label><input type="radio" name="opcion"> Prefiero no responder</label>
+                </div>
+            </div>
+
+            <input type="submit" value="Enviar" class="bg-red-600 text-white px-4 py-2 rounded hover:bg-yellow-500 hover:text-black cursor-pointer w-full">
+        </form>
+    </section>
+
+    
+    <footer class="text-center text-gray-400 py-6 text-sm">
+        Servicios reservados CA de CV Luis Yamil Garcia Romero
+    </footer>
+
+</body>
+</html>
